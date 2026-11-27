@@ -1,0 +1,21 @@
+{
+  "name": "houkago-board-dynamic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Azure App Service + Azure Table Storage + Blob Storage powered student bulletin board",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@azure/data-tables": "^13.3.2",
+    "@azure/storage-blob": "^12.27.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.2"
+  }
+}
